@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0d1b2a; /* dark vibe */
+  color: #e9ecef;
+}
+h1 {
+  text-align: center;
+  padding: 50px;
+}
